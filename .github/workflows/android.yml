@@ -35,7 +35,10 @@ jobs:
           PW="$(printf '%s' "$PI_KEYSTORE_PASSWORD" | tr -d ' \r\n\t')"
           if ! keytool -list -keystore "$KS" -storetype PKCS12 -storepass "$PW" >/dev/null 2>&1; then
             echo "::error title=Şifre::keystore açılamadı: PI_KEYSTORE_PASSWORD yanlış ya da anahtar bozuk (şifre uzunluğu ${#PW}, beklenen 24)"; exit 1; fi
-          echo "::notice title=Anahtar::$(keytool -list -v -keystore "$KS" -storetype PKCS12 -storepass "$PW" 2>/dev/null | grep -m1 'Owner')"
+          FP="$(keytool -list -v -keystore "$KS" -storetype PKCS12 -storepass "$PW" 2>/dev/null | grep -m1 'SHA256:' | awk '{print $2}')"
+          if [ "$FP" != "E0:82:A3:99:02:09:AF:40:0F:9D:5D:80:2E:00:75:89:0C:88:BE:67:D0:60:7B:E1:1E:9D:54:C4:3A:77:86:78" ]; then
+            echo "::error title=Anahtar::yanlış anahtar (parmak izi $FP) — PI_KEYSTORE_BASE64'ü yeni keystore_base64.txt ile güncelleyin"; exit 1; fi
+          echo "::notice title=Anahtar::Selçuk DİKİCİ anahtarı doğrulandı (SHA-256 E0:82:A3:99…86:78)"
           export PI_KEYSTORE_FILE="$KS" PI_KEYSTORE_PASSWORD="$PW"
           gradle assembleRelease bundleRelease --console=plain > "$RUNNER_TEMP/gradle.log" 2>&1 \
             || { grep -E "error|FAILED|What went wrong|>" "$RUNNER_TEMP/gradle.log" | head -15 | while IFS= read -r l; do echo "::error title=Gradle::$l"; done; tail -40 "$RUNNER_TEMP/gradle.log"; exit 1; }
