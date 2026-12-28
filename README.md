@@ -114,7 +114,9 @@ BOBIN.md         bobin sarım tablosu
 [*Releases → Android APK (son derleme)*](https://github.com/selcukdikici1625-svg/pi-dedektor-github/releases/tag/apk-latest)
 bölümüne `PI-Dedektor.apk` olarak koyar. Sürümler **Selçuk DİKİCİ** kalıcı anahtarıyla imzalanır; Google Play için `PI-Dedektor.aab` de aynı yerdedir.
 
-**Windows programı:** *Releases* bölümünden `PI-Dedektor-Windows.zip` indirilir, `PI Dedektor.exe` çalıştırılır.
+**Windows programı:** [*Releases → Windows programı (son derleme)*](https://github.com/selcukdikici1625-svg/pi-dedektor-github/releases/tag/windows-latest) bölümünden `PI-Dedektor-Windows.zip` indirilir, `PI Dedektor.exe` çalıştırılır.
+
+**Google Play:** mağaza görselleri, metinleri ve yayın rehberi [`docs/play/`](docs/play) klasöründe; gizlilik politikası [`docs/GIZLILIK.md`](docs/GIZLILIK.md).
 
 ---
 

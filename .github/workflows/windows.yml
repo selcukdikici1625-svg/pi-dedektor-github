@@ -1,0 +1,43 @@
+# Windows masaüstü programını derler ve Releases bölümüne koyar.
+# İndirme: Releases -> "Windows programı (son derleme)" -> PI-Dedektor-Windows.zip
+name: Windows programı
+on:
+  push:
+    paths: ['windows/**', 'app/**', '.github/workflows/windows.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: '20' }
+      - name: Ortak arayüzü kopyala
+        run: cp app/dedektor_app.html windows/app/dedektor_app.html
+      - name: Paketle (Windows x64)
+        working-directory: windows
+        run: |
+          npm ci --no-audit --no-fund
+          npm run paket
+          mv "dist/PI Dedektor-win32-x64" dist/PI-Dedektor-Windows
+          cd dist && zip -qr ../../PI-Dedektor-Windows.zip PI-Dedektor-Windows
+      - name: Google Play paketi
+        run: zip -qr PI-Dedektor-Google-Play.zip docs/play docs/GIZLILIK.md
+      - name: Releases bölümüne koy
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: windows-latest
+          name: Windows programı (son derleme)
+          body: |
+            PI Dedektör Windows programı — kurulum gerektirmez.
+            1. PI-Dedektor-Windows.zip dosyasını indirip açın.
+            2. "PI Dedektor.exe" dosyasını çalıştırın. Windows uyarı verirse: Ek bilgi -> Yine de çalıştır.
+            3. Wi-Fi'den "PI-Dedektor" ağına bağlanın (şifre 12345678) veya Bluetooth düğmesini kullanın.
+
+            Ayrıca: PI-Dedektor-Google-Play.zip — Play mağaza görselleri, metinleri ve yayın rehberi.
+          files: |
+            PI-Dedektor-Windows.zip
+            PI-Dedektor-Google-Play.zip
+          make_latest: false
