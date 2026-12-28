@@ -1,0 +1,8 @@
+windows/node_modules/
+windows/dist/
+pcb/router/libastar.so
+pcb/*.kicad_prl
+pcb/*-backups/
+__pycache__/
+*.zip
+!pcb/PI-Dedektor-Gerber.zip

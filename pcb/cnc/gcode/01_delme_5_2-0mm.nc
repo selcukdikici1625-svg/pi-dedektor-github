@@ -1,0 +1,34 @@
+( PI Dedektor PCB - Delme 2.0 mm (2 delik) )
+( Takim: 2.0 mm matkap ucu )
+( Sifir: kartin SOL ALT kosesi, Z0 = bakir yuzeyi, birim mm )
+G21
+G90
+G17
+G94
+G0 Z2.000
+M3 S12000
+G4 P2
+G0 X16.760 Y55.000
+G0 Z1.000
+G1 Z-0.600 F60
+G0 Z1.000
+G1 Z-1.200 F60
+G0 Z1.000
+G1 Z-1.800 F60
+G0 Z1.000
+G1 Z-1.900 F60
+G0 Z1.000
+G0 X32.000 Y55.000
+G0 Z1.000
+G1 Z-0.600 F60
+G0 Z1.000
+G1 Z-1.200 F60
+G0 Z1.000
+G1 Z-1.800 F60
+G0 Z1.000
+G1 Z-1.900 F60
+G0 Z1.000
+G0 Z2.000
+M5
+G0 X0 Y0
+M2

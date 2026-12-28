@@ -1,0 +1,401 @@
+** Drc report for /home/claude/pi-dedektor/pcb/PI_Dedektor.kicad_pcb **
+** Created on 2026-12-16 21:43:47 **
+
+** Found 117 DRC violations **
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(177.5000 mm, 77.5000 mm): Reference 'C10'
+    @(177.3700 mm, 82.1900 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(151.5000 mm, 107.5000 mm): Reference 'CD6'
+    @(148.8800 mm, 107.3700 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(161.6300 mm, 108.9200 mm): Reference 'R19'
+    @(161.3700 mm, 112.1900 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(161.3700 mm, 128.1900 mm): Line on F.Silkscreen
+    @(161.6300 mm, 124.9200 mm): Reference 'R21'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(123.0800 mm, 113.6300 mm): Reference 'R10'
+    @(119.8100 mm, 113.3700 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(109.5700 mm, 135.0400 mm): Line on F.Silkscreen
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(109.6100 mm, 135.0400 mm): Line on F.Silkscreen
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(109.6500 mm, 135.0400 mm): Line on F.Silkscreen
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+    @(110.2910 mm, 135.0400 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+    @(110.3310 mm, 135.0400 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+    @(110.3710 mm, 135.0400 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+    @(110.4110 mm, 135.0400 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+    @(110.4510 mm, 135.0400 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+    @(109.2500 mm, 134.0000 mm): Circle on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(110.0510 mm, 135.0400 mm): Line on F.Silkscreen
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(110.0910 mm, 135.0400 mm): Line on F.Silkscreen
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(110.1310 mm, 135.0400 mm): Line on F.Silkscreen
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(110.1710 mm, 135.0400 mm): Line on F.Silkscreen
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(110.2110 mm, 135.0400 mm): Line on F.Silkscreen
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(110.2510 mm, 135.0400 mm): Line on F.Silkscreen
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+    @(109.8100 mm, 135.0400 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+    @(109.8500 mm, 135.0400 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+    @(109.8900 mm, 135.0400 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+    @(109.9300 mm, 135.0400 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+    @(109.9710 mm, 135.0400 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+    @(110.0110 mm, 135.0400 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+    @(109.2500 mm, 130.7700 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+    @(109.2900 mm, 130.7700 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+    @(109.3300 mm, 130.7700 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+    @(109.3700 mm, 130.7720 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+    @(109.4100 mm, 130.7730 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+    @(109.4900 mm, 135.0400 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+    @(109.5300 mm, 135.0400 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(109.2500 mm, 137.6000 mm): Reference 'CE2'
+    @(109.4500 mm, 130.7760 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(147.3700 mm, 92.1200 mm): Line on F.Silkscreen
+    @(147.5000 mm, 89.5000 mm): Reference 'CD3'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(123.6300 mm, 70.9200 mm): Reference 'R6'
+    @(123.3700 mm, 74.1900 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(127.6300 mm, 70.9200 mm): Reference 'R7'
+    @(127.3700 mm, 74.1900 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(135.6300 mm, 120.9200 mm): Reference 'R15'
+    @(135.3700 mm, 124.1900 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(150.0000 mm, 86.0000 mm): PCB Text 'ANALOG' on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(198.0000 mm, 52.0000 mm): PCB Text 'ESP32 DevKitC V4 (38 pin) - USB as...' on F.Silkscreen
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_THT'.
+    Local override; Severity: warning
+    @(144.0000 mm, 150.0000 mm): Footprint C13
+[lib_footprint_issues]: The current configuration does not include the library 'Connector_PinHeader_2.54mm'.
+    Local override; Severity: warning
+    @(56.0000 mm, 132.0000 mm): Footprint J5
+[lib_footprint_issues]: The current configuration does not include the library 'Package_DIP'.
+    Local override; Severity: warning
+    @(64.0000 mm, 142.0000 mm): Footprint U3
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_THT'.
+    Local override; Severity: warning
+    @(98.0000 mm, 156.0000 mm): Footprint C8
+[lib_footprint_issues]: The current configuration does not include the library 'Resistor_THT'.
+    Local override; Severity: warning
+    @(126.0000 mm, 76.0000 mm): Footprint R6
+[lib_footprint_issues]: The current configuration does not include the library 'Button_Switch_THT'.
+    Local override; Severity: warning
+    @(186.0000 mm, 134.0000 mm): Footprint SW2
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_THT'.
+    Local override; Severity: warning
+    @(78.0000 mm, 150.0000 mm): Footprint CD8
+[lib_footprint_issues]: The current configuration does not include the library 'Resistor_THT'.
+    Local override; Severity: warning
+    @(174.0000 mm, 148.0000 mm): Footprint R12
+[lib_footprint_issues]: The current configuration does not include the library 'Resistor_THT'.
+    Local override; Severity: warning
+    @(160.0000 mm, 130.0000 mm): Footprint R20
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_THT'.
+    Local override; Severity: warning
+    @(149.0000 mm, 110.0000 mm): Footprint CD6
+[lib_footprint_issues]: The current configuration does not include the library 'Resistor_THT'.
+    Local override; Severity: warning
+    @(144.0000 mm, 158.0000 mm): Footprint R16
+[lib_footprint_issues]: The current configuration does not include the library 'Resistor_THT'.
+    Local override; Severity: warning
+    @(176.0000 mm, 68.0000 mm): Footprint R11
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_THT'.
+    Local override; Severity: warning
+    @(160.0000 mm, 152.0000 mm): Footprint C15
+[lib_footprint_issues]: The current configuration does not include the library 'Resistor_THT'.
+    Local override; Severity: warning
+    @(78.0000 mm, 120.0000 mm): Footprint R3
+[lib_footprint_issues]: The current configuration does not include the library 'TerminalBlock_Phoenix'.
+    Local override; Severity: warning
+    @(56.0000 mm, 88.0000 mm): Footprint J2
+[lib_footprint_issues]: The current configuration does not include the library 'Package_TO_SOT_THT'.
+    Local override; Severity: warning
+    @(110.0000 mm, 58.0000 mm): Footprint Q1
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_THT'.
+    Local override; Severity: warning
+    @(146.0000 mm, 92.0000 mm): Footprint CD2
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_THT'.
+    Local override; Severity: warning
+    @(150.0000 mm, 92.0000 mm): Footprint CD3
+[lib_footprint_issues]: The current configuration does not include the library 'Diode_THT'.
+    Local override; Severity: warning
+    @(82.0000 mm, 110.0000 mm): Footprint D1
+[lib_footprint_issues]: The current configuration does not include the library 'Connector_PinHeader_2.54mm'.
+    Local override; Severity: warning
+    @(190.0000 mm, 124.0000 mm): Footprint J9
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_THT'.
+    Local override; Severity: warning
+    @(149.0000 mm, 106.0000 mm): Footprint CD7
+[lib_footprint_issues]: The current configuration does not include the library 'Fuse'.
+    Local override; Severity: warning
+    @(66.0000 mm, 102.0000 mm): Footprint F1
+[lib_footprint_issues]: The current configuration does not include the library 'Package_TO_SOT_THT'.
+    Local override; Severity: warning
+    @(90.0000 mm, 128.0000 mm): Footprint U2
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_THT'.
+    Local override; Severity: warning
+    @(176.0000 mm, 100.0000 mm): Footprint C11
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_THT'.
+    Local override; Severity: warning
+    @(144.0000 mm, 142.0000 mm): Footprint C12
+[lib_footprint_issues]: The current configuration does not include the library 'Resistor_THT'.
+    Local override; Severity: warning
+    @(130.0000 mm, 76.0000 mm): Footprint R7
+[lib_footprint_issues]: The current configuration does not include the library 'MountingHole'.
+    Local override; Severity: warning
+    @(216.0000 mm, 54.0000 mm): Footprint H2
+[lib_footprint_issues]: The current configuration does not include the library 'Connector_PinSocket_2.54mm'.
+    Local override; Severity: warning
+    @(186.0000 mm, 60.0000 mm): Footprint J7
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_THT'.
+    Local override; Severity: warning
+    @(160.0000 mm, 146.0000 mm): Footprint C14
+[lib_footprint_issues]: The current configuration does not include the library 'Resistor_THT'.
+    Local override; Severity: warning
+    @(164.0000 mm, 114.0000 mm): Footprint R19
+[lib_footprint_issues]: The current configuration does not include the library 'Resistor_THT'.
+    Local override; Severity: warning
+    @(118.0000 mm, 92.0000 mm): Footprint R8
+[lib_footprint_issues]: The current configuration does not include the library 'Resistor_THT'.
+    Local override; Severity: warning
+    @(118.0000 mm, 112.0000 mm): Footprint R9
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_THT'.
+    Local override; Severity: warning
+    @(78.0000 mm, 142.0000 mm): Footprint C6
+[lib_footprint_issues]: The current configuration does not include the library 'Package_DIP'.
+    Local override; Severity: warning
+    @(144.0000 mm, 114.0000 mm): Footprint U8
+[lib_footprint_issues]: The current configuration does not include the library 'Diode_THT'.
+    Local override; Severity: warning
+    @(118.0000 mm, 104.0000 mm): Footprint D3
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_THT'.
+    Local override; Severity: warning
+    @(110.0000 mm, 150.0000 mm): Footprint CD4
+[lib_footprint_issues]: The current configuration does not include the library 'Resistor_THT'.
+    Local override; Severity: warning
+    @(180.0000 mm, 94.0000 mm): Footprint R2
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_THT'.
+    Local override; Severity: warning
+    @(80.0000 mm, 128.0000 mm): Footprint C4
+[lib_footprint_issues]: The current configuration does not include the library 'Package_DIP'.
+    Local override; Severity: warning
+    @(134.0000 mm, 94.0000 mm): Footprint U6
+[lib_footprint_issues]: The current configuration does not include the library 'Package_DIP'.
+    Local override; Severity: warning
+    @(120.0000 mm, 126.0000 mm): Footprint U7
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_THT'.
+    Local override; Severity: warning
+    @(180.0000 mm, 80.0000 mm): Footprint C10
+[lib_footprint_issues]: The current configuration does not include the library 'Diode_THT'.
+    Local override; Severity: warning
+    @(118.0000 mm, 98.0000 mm): Footprint D2
+[lib_footprint_issues]: The current configuration does not include the library 'MountingHole'.
+    Local override; Severity: warning
+    @(54.0000 mm, 54.0000 mm): Footprint H1
+[lib_footprint_issues]: The current configuration does not include the library 'MountingHole'.
+    Local override; Severity: warning
+    @(54.0000 mm, 161.0000 mm): Footprint H3
+[lib_footprint_issues]: The current configuration does not include the library 'Button_Switch_THT'.
+    Local override; Severity: warning
+    @(202.0000 mm, 134.0000 mm): Footprint SW3
+[lib_footprint_issues]: The current configuration does not include the library 'Resistor_THT'.
+    Local override; Severity: warning
+    @(138.0000 mm, 126.0000 mm): Footprint R15
+[lib_footprint_issues]: The current configuration does not include the library 'Resistor_THT'.
+    Local override; Severity: warning
+    @(118.0000 mm, 116.0000 mm): Footprint R10
+[lib_footprint_issues]: The current configuration does not include the library 'Connector_PinSocket_2.54mm'.
+    Local override; Severity: warning
+    @(211.4000 mm, 60.0000 mm): Footprint J8
+[lib_footprint_issues]: The current configuration does not include the library 'Resistor_THT'.
+    Local override; Severity: warning
+    @(86.0000 mm, 142.0000 mm): Footprint R4
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_THT'.
+    Local override; Severity: warning
+    @(72.0000 mm, 70.0000 mm): Footprint C1
+[lib_footprint_issues]: The current configuration does not include the library 'TerminalBlock_Phoenix'.
+    Local override; Severity: warning
+    @(138.0000 mm, 68.0000 mm): Footprint J3
+[lib_footprint_issues]: The current configuration does not include the library 'Resistor_THT'.
+    Local override; Severity: warning
+    @(164.0000 mm, 130.0000 mm): Footprint R21
+[lib_footprint_issues]: The current configuration does not include the library 'Connector_PinHeader_2.54mm'.
+    Local override; Severity: warning
+    @(212.0000 mm, 148.0000 mm): Footprint J10
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_THT'.
+    Local override; Severity: warning
+    @(108.0000 mm, 134.0000 mm): Footprint CE1
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_THT'.
+    Local override; Severity: warning
+    @(100.0000 mm, 142.0000 mm): Footprint C7
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_THT'.
+    Local override; Severity: warning
+    @(108.0000 mm, 142.0000 mm): Footprint CE2
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_THT'.
+    Local override; Severity: warning
+    @(101.0000 mm, 128.0000 mm): Footprint C5
+[lib_footprint_issues]: The current configuration does not include the library 'Connector_PinSocket_2.54mm'.
+    Local override; Severity: warning
+    @(172.0000 mm, 114.0000 mm): Footprint J6
+[lib_footprint_issues]: The current configuration does not include the library 'Resistor_THT'.
+    Local override; Severity: warning
+    @(136.0000 mm, 56.0000 mm): Footprint RD
+[lib_footprint_issues]: The current configuration does not include the library 'Resistor_THT'.
+    Local override; Severity: warning
+    @(134.0000 mm, 126.0000 mm): Footprint R14
+[lib_footprint_issues]: The current configuration does not include the library 'Resistor_THT'.
+    Local override; Severity: warning
+    @(122.0000 mm, 76.0000 mm): Footprint R5
+[lib_footprint_issues]: The current configuration does not include the library 'Package_DIP'.
+    Local override; Severity: warning
+    @(108.0000 mm, 80.0000 mm): Footprint U5
+[lib_footprint_issues]: The current configuration does not include the library 'TerminalBlock_Phoenix'.
+    Local override; Severity: warning
+    @(56.0000 mm, 70.0000 mm): Footprint J1
+[lib_footprint_issues]: The current configuration does not include the library 'Resistor_THT'.
+    Local override; Severity: warning
+    @(144.0000 mm, 134.0000 mm): Footprint R17
+[lib_footprint_issues]: The current configuration does not include the library 'Resistor_THT'.
+    Local override; Severity: warning
+    @(198.0000 mm, 156.0000 mm): Footprint R13
+[lib_footprint_issues]: The current configuration does not include the library 'MountingHole'.
+    Local override; Severity: warning
+    @(216.0000 mm, 161.0000 mm): Footprint H4
+[lib_footprint_issues]: The current configuration does not include the library 'Resistor_THT'.
+    Local override; Severity: warning
+    @(160.0000 mm, 114.0000 mm): Footprint R18
+[lib_footprint_issues]: The current configuration does not include the library 'Package_TO_SOT_THT'.
+    Local override; Severity: warning
+    @(90.0000 mm, 156.0000 mm): Footprint U4
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_THT'.
+    Local override; Severity: warning
+    @(102.0000 mm, 94.0000 mm): Footprint CD1
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_THT'.
+    Local override; Severity: warning
+    @(110.0000 mm, 156.0000 mm): Footprint CD5
+[lib_footprint_issues]: The current configuration does not include the library 'Resistor_THT'.
+    Local override; Severity: warning
+    @(176.0000 mm, 84.0000 mm): Footprint R1
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_THT'.
+    Local override; Severity: warning
+    @(66.0000 mm, 130.0000 mm): Footprint C3
+[lib_footprint_issues]: The current configuration does not include the library 'Package_TO_SOT_THT'.
+    Local override; Severity: warning
+    @(190.0000 mm, 152.0000 mm): Footprint Q2
+[lib_footprint_issues]: The current configuration does not include the library 'Capacitor_THT'.
+    Local override; Severity: warning
+    @(92.0000 mm, 70.0000 mm): Footprint C2
+[lib_footprint_issues]: The current configuration does not include the library 'Connector_PinHeader_2.54mm'.
+    Local override; Severity: warning
+    @(56.0000 mm, 122.0000 mm): Footprint J4
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(50.0000 mm, 165.0000 mm): Line on Edge.Cuts
+    @(49.7400 mm, 85.5000 mm): Reference 'J2'
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(50.0000 mm, 165.0000 mm): Line on Edge.Cuts
+    @(49.7400 mm, 67.5000 mm): Reference 'J1'
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

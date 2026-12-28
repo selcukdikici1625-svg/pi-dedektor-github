@@ -1,0 +1,66 @@
+﻿Ref,Parça,Değer / model,Adet,Kılıf / birim,Bölüm,Not
+BT1,Akü,12 V LiFePO4 6–10 Ah (veya kurşun-asit 7 Ah),1,—,Güç,"2,5 m ve 5 m bobinde 10 Ah önerilir"
+SW1,Açma/kapama anahtarı,10 A 12 V toggle,1,panel,Güç,
+F1,Sigorta + yuva,5 A hızlı,1,5×20 mm,Güç,
+D1,Schottky diyot,SB560 (5 A 60 V),1,DO-201AD,Güç,Ters bağlantı koruması
+"C1, C2",Elektrolitik kondansatör,2200 µF 25 V low-ESR,2,radyal,Güç,Q1'e en yakın yere
+U1,DC-DC düşürücü modül,"MP1584EN 3 A (5,0 V'a ayarla)",1,modül,Güç,ESP32 ve GPS beslemesi
+C3,Elektrolitik kondansatör,470 µF 16 V,1,radyal,Güç,
+R3,Direnç,47 Ω 1/4 W,1,THT,Güç,
+C4,Elektrolitik kondansatör,100 µF 25 V,1,radyal,Güç,
+U2,Lineer regülatör,78L05,1,TO-92,Güç,+5VA analog besleme
+"C5, C6",Elektrolitik kondansatör,10 µF 16 V,2,radyal,Güç,
+U3,Şarj pompası,TC7660S,1,DIP-8,Güç,−5VA üretir
+R4,Direnç,10 Ω 1/4 W,1,THT,Güç,
+C7,Elektrolitik kondansatör,100 µF 16 V,1,radyal,Güç,Artı ucu GND'ye
+U4,LDO regülatör,MCP1700-3302E,1,TO-92,Güç,+3V3A (ADS1115)
+C8,Seramik kondansatör,1 µF,1,THT,Güç,
+U5,MOSFET sürücü,TC4429 (evirici),1,DIP-8,Verici,
+Q1,P-kanal MOSFET,IRF9640 (−200 V 11 A),1,TO-220,Verici,Soğutucu ve izolasyon pedi ile
+—,Soğutucu + mika ped + burç,"TO-220, ≤10 °C/W",1,—,Verici,
+R5,Direnç,10 kΩ 1/4 W,1,THT,Verici,Açılışta TX kapalı tutar
+R6,Direnç,10 Ω 1/4 W,1,THT,Verici,
+R7,Direnç,1 kΩ 1/4 W,1,THT,Verici,
+RD,Sönüm direnci,820 Ω 1 W,1,THT,Verici,600–1000 Ω arası ayarlanır; denemede 1 kΩ trimpot + 470 Ω seri
+"R8, R10",Direnç,1 kΩ 1/4 W %1,2,THT,Ön yükselteç,
+R9,Direnç,47 kΩ 1/4 W %1,1,THT,Ön yükselteç,
+"D2, D3",Sinyal diyotu,1N4148,2,DO-35,Ön yükselteç,
+U6,Düşük gürültülü op-amp,NE5534P,1,DIP-8,Ön yükselteç,
+U7,Analog anahtar,"DG442 (4 kanal, TTL lojik)",1,DIP-16,Örnekleme,
+U8,Çift op-amp,TL072,1,DIP-8,Örnekleme,
+"R14, R15",Direnç (entegratör girişi),10 kΩ %1,2,THT,Örnekleme,
+"C12, C13",Film kondansatör,1 µF 63 V polyester,2,THT,Örnekleme,"Seramik değil, film olmalı"
+"R16, R17",Direnç (sızıntı),1 MΩ %1,2,THT,Örnekleme,
+R18–R21,Direnç (seviye kaydırma),10 kΩ %1,4,THT,Örnekleme,
+"C14, C15",Seramik kondansatör,100 nF,2,THT,Örnekleme,
+U9,16 bit ADC modülü,ADS1115 (I²C 0x48),1,modül,Örnekleme,Modül üstündeki pull-up'lar yeterli
+U10,Mikrodenetleyici kartı,"ESP32 DevKit V1 (ESP32-WROOM-32, 38 pin)",1,modül,Kontrol,Bluetooth ve Wi-Fi dahili
+U11,GPS alıcısı,u-blox NEO-M8N modülü + aktif seramik anten,1,modül,Kontrol,Alternatif: GY-NEO6MV2 veya BN-220
+R11,Direnç (bobin tanıma),10 kΩ %1,1,THT,Kontrol,
+R1,Direnç (akü bölücü),100 kΩ %1,1,THT,Kontrol,
+R2,Direnç (akü bölücü),22 kΩ %1,1,THT,Kontrol,
+"C10, C11",Seramik kondansatör,100 nF,2,THT,Kontrol,
+"SW2, SW3",Basmalı buton,12×12 mm veya panel tipi,2,—,Kontrol,
+Q2,NPN transistör,BC547,1,TO-92,Kontrol,
+R12,Direnç,1 kΩ 1/4 W,1,THT,Kontrol,
+R13,Direnç,100 Ω 1/4 W,1,THT,Kontrol,
+BZ1,"Pasif buzzer + 3,5 mm kulaklık jakı",12 mm pasif,1,—,Kontrol,Aktif buzzer değil
+J1,Havacılık soketi (panel),GX16-4 dişi,1,panel,Bağlantı,
+—,Dekuplaj kondansatörü,100 nF seramik,12,THT,Genel,Her entegrenin besleme pinine
+—,Dekuplaj elektrolitik,10 µF 16 V,6,radyal,Genel,
+—,Entegre soketi,DIP-8,4,—,Genel,"U3, U5, U6, U8"
+—,Entegre soketi,DIP-16,1,—,Genel,U7
+—,Dişi pin header,"2,54 mm 1×20",2,—,Genel,ESP32 ve modüller için
+—,Proje kutusu,ABS IP65 ~200×120×75 mm,1,—,Genel,
+—,Akü kablosu + XT60 konnektör,"1,5 mm²",1,—,Genel,
+—,GX16-4 erkek fiş,her bobin için 1,8,—,Bobin,
+—,Kimlik direnci seti %1,"1k 2,2k 3,3k 4,7k 6,8k 10k 15k 22k",1,THT,Bobin,Fişin içinde pin3–pin4 arasına
+—,Emaye bobin teli,"0,8 mm (AWG20) — 30/40/50 cm",63,metre,Bobin,%5 fazla dahil
+—,Emaye bobin teli,"1,0 mm (AWG18) — 60/70 cm",52,metre,Bobin,%5 fazla dahil
+—,Çok telli PVC kablo,"0,75 mm² — 1 m bobin",34,metre,Bobin,
+—,Çok telli PVC kablo,"1,5 mm² — 2,5 m bobin",51,metre,Bobin,
+—,Çok telli PVC kablo,"2,5 mm² — 5 m bobin",66,metre,Bobin,
+—,Alüminyum folyo bant,50 mm,2,rulo,Bobin,Ekranlama; uçlar birleşmez
+—,Ekranlı 2 damarlı kablo,"2×0,75 mm² — küçük bobinler",8,metre,Bobin,"Bağlantı kablosu ≤1,5 m"
+—,Ekranlı 2 damarlı kablo,"2×1,5 mm² — 1–5 m bobinler",9,metre,Bobin,Bağlantı kablosu ≤3 m
+—,Bobin gövdesi malzemesi,"16–25 mm PVC boru, dirsek, esnek hortum",1,set,Bobin,BOBIN.md'ye göre
