@@ -18,8 +18,8 @@ jobs:
       PI_KEY_ALIAS: pidedektor
     defaults: { run: { working-directory: android } }
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
         with: { distribution: temurin, java-version: '17' }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.9' }
@@ -27,12 +27,21 @@ jobs:
       - name: İmzalı sürüm (Selçuk DİKİCİ anahtarı)
         if: env.KS_B64 != ''
         run: |
-          echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/release.jks"
-          export PI_KEYSTORE_FILE="$RUNNER_TEMP/release.jks"
-          gradle assembleRelease bundleRelease
+          set -o pipefail
+          KS="$RUNNER_TEMP/release.jks"
+          printf '%s' "$KS_B64" | tr -d ' \r\n\t' | base64 -d > "$KS" 2>/dev/null \
+            || { echo "::error title=Anahtar::PI_KEYSTORE_BASE64 çözülemedi (eksik/bozuk kopyalanmış olabilir)"; exit 1; }
+          echo "::notice title=Anahtar::çözülen dosya $(stat -c%s "$KS") bayt (beklenen 4368)"
+          PW="$(printf '%s' "$PI_KEYSTORE_PASSWORD" | tr -d ' \r\n\t')"
+          if ! keytool -list -keystore "$KS" -storetype PKCS12 -storepass "$PW" >/dev/null 2>&1; then
+            echo "::error title=Şifre::keystore açılamadı: PI_KEYSTORE_PASSWORD yanlış ya da anahtar bozuk (şifre uzunluğu ${#PW}, beklenen 24)"; exit 1; fi
+          echo "::notice title=Anahtar::$(keytool -list -v -keystore "$KS" -storetype PKCS12 -storepass "$PW" 2>/dev/null | grep -m1 'Owner')"
+          export PI_KEYSTORE_FILE="$KS" PI_KEYSTORE_PASSWORD="$PW"
+          gradle assembleRelease bundleRelease --console=plain > "$RUNNER_TEMP/gradle.log" 2>&1 \
+            || { grep -E "error|FAILED|What went wrong|>" "$RUNNER_TEMP/gradle.log" | head -15 | while IFS= read -r l; do echo "::error title=Gradle::$l"; done; tail -40 "$RUNNER_TEMP/gradle.log"; exit 1; }
           cp app/build/outputs/apk/release/app-release.apk ../PI-Dedektor.apk
           cp app/build/outputs/bundle/release/app-release.aab ../PI-Dedektor.aab
-          rm -f "$RUNNER_TEMP/release.jks"
+          rm -f "$KS"
           echo "IMZA=Kalıcı imza: CN=Selçuk DİKİCİ" >> "$GITHUB_ENV"
 
       - name: Geçici (debug) imzalı sürüm
