@@ -1,7 +1,9 @@
-# GitHub'a yüklendiğinde APK'yı bulutta otomatik derler.
-# Sonuç: Actions sekmesi -> son çalışma -> Artifacts -> PI-Dedektor-APK
+# GitHub'a her yüklemede APK'yı bulutta derler ve "Releases" bölümüne koyar.
+# İndirme: Releases -> "Android APK (son derleme)" -> PI-Dedektor.apk
 name: Android APK
 on: [push, workflow_dispatch]
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -13,7 +15,19 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.9' }
       - run: gradle assembleDebug
+      - run: cp app/build/outputs/apk/debug/app-debug.apk ../PI-Dedektor.apk
       - uses: actions/upload-artifact@v4
         with:
           name: PI-Dedektor-APK
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          path: PI-Dedektor.apk
+      - name: Releases bölümüne koy
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: apk-latest
+          name: Android APK (son derleme)
+          body: |
+            PI Dedektör Android uygulaması — her yüklemede otomatik derlenir.
+            Kurulum: PI-Dedektor.apk dosyasını telefona indirin, "bilinmeyen kaynaklardan yükleme" iznini verin.
+            Not: hata ayıklama (debug) imzalıdır; Google Play dışı kurulum içindir.
+          files: PI-Dedektor.apk
+          make_latest: true
