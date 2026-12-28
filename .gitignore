@@ -6,3 +6,7 @@ pcb/*-backups/
 __pycache__/
 *.zip
 !pcb/PI-Dedektor-Gerber.zip
+# imza anahtarları asla depoya girmez
+*.jks
+*.keystore
+keystore_base64.txt

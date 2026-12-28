@@ -1,4 +1,9 @@
 plugins { id 'com.android.application' }
+
+// Kalıcı imza anahtarı ortam değişkenlerinden okunur (GitHub Secrets veya kendi bilgisayarınız).
+// Anahtar yoksa "release" derlemesi imzasız kalır; GitHub iş akışı o zaman debug APK üretir.
+def ksFile = System.getenv('PI_KEYSTORE_FILE')
+
 android {
     namespace 'com.pidedektor.app'
     compileSdk 34
@@ -6,9 +11,24 @@ android {
         applicationId "com.pidedektor.app"
         minSdk 24
         targetSdk 34
-        versionCode 1
-        versionName "1.0"
+        versionCode 2
+        versionName "1.0.1"
     }
-    buildTypes { release { minifyEnabled false } }
+    signingConfigs {
+        release {
+            if (ksFile) {
+                storeFile file(ksFile)
+                storePassword System.getenv('PI_KEYSTORE_PASSWORD')
+                keyAlias System.getenv('PI_KEY_ALIAS') ?: 'pidedektor'
+                keyPassword System.getenv('PI_KEY_PASSWORD') ?: System.getenv('PI_KEYSTORE_PASSWORD')
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (ksFile) signingConfig signingConfigs.release
+        }
+    }
     compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
 }

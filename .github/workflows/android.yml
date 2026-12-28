@@ -1,5 +1,10 @@
-# GitHub'a her yüklemede APK'yı bulutta derler ve "Releases" bölümüne koyar.
-# İndirme: Releases -> "Android APK (son derleme)" -> PI-Dedektor.apk
+# GitHub'a her yüklemede Android uygulamasını bulutta derler ve "Releases" bölümüne koyar.
+#
+# Kalıcı imza (Selçuk DİKİCİ) için depo ayarlarında şu Secrets tanımlı olmalı:
+#   Settings -> Secrets and variables -> Actions -> New repository secret
+#     PI_KEYSTORE_BASE64    keystore dosyasının base64 hali
+#     PI_KEYSTORE_PASSWORD  keystore şifresi
+# Secrets yoksa geçici (debug) imzalı APK üretilir.
 name: Android APK
 on: [push, workflow_dispatch]
 permissions:
@@ -7,6 +12,10 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      KS_B64: ${{ secrets.PI_KEYSTORE_BASE64 }}
+      PI_KEYSTORE_PASSWORD: ${{ secrets.PI_KEYSTORE_PASSWORD }}
+      PI_KEY_ALIAS: pidedektor
     defaults: { run: { working-directory: android } }
     steps:
       - uses: actions/checkout@v4
@@ -14,12 +23,33 @@ jobs:
         with: { distribution: temurin, java-version: '17' }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.9' }
-      - run: gradle assembleDebug
-      - run: cp app/build/outputs/apk/debug/app-debug.apk ../PI-Dedektor.apk
+
+      - name: İmzalı sürüm (Selçuk DİKİCİ anahtarı)
+        if: env.KS_B64 != ''
+        run: |
+          echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/release.jks"
+          export PI_KEYSTORE_FILE="$RUNNER_TEMP/release.jks"
+          gradle assembleRelease bundleRelease
+          cp app/build/outputs/apk/release/app-release.apk ../PI-Dedektor.apk
+          cp app/build/outputs/bundle/release/app-release.aab ../PI-Dedektor.aab
+          rm -f "$RUNNER_TEMP/release.jks"
+          echo "IMZA=Kalıcı imza: CN=Selçuk DİKİCİ" >> "$GITHUB_ENV"
+
+      - name: Geçici (debug) imzalı sürüm
+        if: env.KS_B64 == ''
+        run: |
+          gradle assembleDebug
+          cp app/build/outputs/apk/debug/app-debug.apk ../PI-Dedektor.apk
+          echo "IMZA=Geçici (debug) imza — kalıcı anahtar Secrets'a eklenmedi" >> "$GITHUB_ENV"
+
       - uses: actions/upload-artifact@v4
         with:
           name: PI-Dedektor-APK
-          path: PI-Dedektor.apk
+          path: |
+            PI-Dedektor.apk
+            PI-Dedektor.aab
+          if-no-files-found: ignore
+
       - name: Releases bölümüne koy
         uses: softprops/action-gh-release@v2
         with:
@@ -27,7 +57,12 @@ jobs:
           name: Android APK (son derleme)
           body: |
             PI Dedektör Android uygulaması — her yüklemede otomatik derlenir.
+            ${{ env.IMZA }}
+
             Kurulum: PI-Dedektor.apk dosyasını telefona indirin, "bilinmeyen kaynaklardan yükleme" iznini verin.
-            Not: hata ayıklama (debug) imzalıdır; Google Play dışı kurulum içindir.
-          files: PI-Dedektor.apk
+            Google Play için: PI-Dedektor.aab (yalnızca kalıcı imzalı derlemede bulunur).
+          files: |
+            PI-Dedektor.apk
+            PI-Dedektor.aab
+          fail_on_unmatched_files: false
           make_latest: true
