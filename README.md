@@ -146,3 +146,9 @@ amaçlar için paylaşılmıştır. Sahada kullanmadan önce gerekli izinleri al
 | Donanım | Henüz kurulup denenmedi |
 
 Hata bulursanız *Issues* bölümüne yazın.
+
+## Makale (ön baskı)
+
+Selçuk Dikici, *Design of an Open Pulse Induction Metal Detector with Eight Inductance-Matched Coils*, 30 Aralık 2026: [PDF, İngilizce](docs/preprint-pi-detector.pdf)
+
+Hakem değerlendirmesinden geçmemiştir. Claude (Anthropic) desteğiyle hazırlanmıştır.
