@@ -1,4 +1,4 @@
-** Drc report for /home/claude/pi-dedektor/pcb/PI_Dedektor.kicad_pcb **
+** Drc report for /home/user/pi-dedektor/pcb/PI_Dedektor.kicad_pcb **
 ** Created on 2026-12-16 21:43:47 **
 
 ** Found 117 DRC violations **
